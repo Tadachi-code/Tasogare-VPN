@@ -6,13 +6,19 @@ VPNと称したトラップ
 /
 ├── audio/
 │   └── sound.mp3
+│
 ├── html/
 │   └── popup.html
+│
 ├── js/
 │   ├── DOMcontent.js
 │   └── popup.js
-├── images/
 │
+├── images/
+│   ├── mark_batsu.png
+│   ├──
+│   ├──
+│   └──
 ```
 ## 使い方
 chrome(又はedge)の拡張機能に.zipをそのままいれる
