@@ -9,8 +9,10 @@ VPNと称したトラップ
 ├── html/
 │   └── popup.html
 ├── js/
-│　　└──
-
+│   ├── DOMcontent.js
+│   └── popup.js
+├── images/
+│
 ```
 ## 使い方
 chrome(又はedge)の拡張機能に.zipをそのままいれる
