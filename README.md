@@ -43,12 +43,15 @@ VPNと称したトラップ
 - 対象URLは`./manifest.json`の
 ```json
 [
-  "content":{
-    "match": [
-      "https://example.com",
-      "https://example2.com"
-    ]
-  }
+  "content_scripts": [
+    {
+      "matches": [
+        "https://example.com",
+        "https://examples2.com"
+      ],
+      "js": ["js/DOMcontent.js"]
+    }
+  ]
 ]
 ```
 のように記述。
