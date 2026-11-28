@@ -4,10 +4,10 @@ VPNと称したトラップ
 ## 構造
 ```
 /
-├──audio/
-│   └──sound.mp3
-├──html/
-│   └──popup.html
+├── audio/
+│   └── sound.mp3
+├── html/
+│   └── popup.html
 ```
 ## 使い方
 chrome(又はedge)の拡張機能に.zipをそのままいれる
