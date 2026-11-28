@@ -16,9 +16,13 @@ VPNと称したトラップ
 │
 ├── images/
 │   ├── mark_batsu.png
+│   ├── tasogare_128.png
+│   ├── tasogare_256.png
+│   └── tasogare_512.png
+│
+├── publish/
 │   ├──
-│   ├──
-│   └──
+
 ```
 ## 使い方
 chrome(又はedge)の拡張機能に.zipをそのままいれる
