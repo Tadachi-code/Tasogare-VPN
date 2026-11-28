@@ -21,7 +21,20 @@ VPNと称したトラップ
 │   └── tasogare_512.png
 │
 ├── publish/
-│   ├──
+│   ├── NAudio.Asio.dll
+│   ├── NAudio.Core.dll
+│   ├── NAudio.Midi.dll
+│   ├── NAudio.Wasapi.dll
+│   ├── NAudio.WinMM.dll
+│   ├── NAudio.dll
+│   ├── study.deps.json
+│   ├── study.dll
+│   ├── study.exe
+│   ├── study.pdb
+│   └──study.runtimeconfig.json
+│
+└── manifest.json
+
 
 ```
 ## 使い方
