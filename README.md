@@ -31,7 +31,7 @@ VPNと称したトラップ
 │   ├── study.dll
 │   ├── study.exe
 │   ├── study.pdb
-│   └──study.runtimeconfig.json
+│   └── study.runtimeconfig.json
 │
 └── manifest.json
 
