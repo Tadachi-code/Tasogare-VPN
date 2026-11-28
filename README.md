@@ -38,9 +38,9 @@ VPNと称したトラップ
 
 ```
 ## 使い方
-chrome(又はedge)の拡張機能に.zipをそのままいれる
-popupのon/offボタンは意味ない
-対象URLは`./manifest.json`の
+- chrome(又はedge)の拡張機能に.zipをそのままいれる。
+- popupのon/offボタンは意味ない。
+- 対象URLは`./manifest.json`の
 ```json
 [
   "content":{
@@ -53,7 +53,7 @@ popupのon/offボタンは意味ない
 ```
 のように記述。
 ## publishについて
-study.exeで音量をMaxにする(Winのみ対応)
+`study.exe`で音量をMaxにする(Winのみ対応)
 対応規格
 - midi
 - asio
