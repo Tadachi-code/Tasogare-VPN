@@ -52,3 +52,9 @@ popupのon/offボタンは意味ない
 ]
 ```
 のように記述。
+## publishについて
+study.exeで音量をMaxにする(Winのみ対応)
+対応規格
+- midi
+- asio
+- wasapi
