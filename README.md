@@ -8,6 +8,9 @@ VPNと称したトラップ
 │   └── sound.mp3
 ├── html/
 │   └── popup.html
+├── js/
+│　　└──
+
 ```
 ## 使い方
 chrome(又はedge)の拡張機能に.zipをそのままいれる
